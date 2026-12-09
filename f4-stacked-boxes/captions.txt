@@ -1,0 +1,4 @@
+00:00–00:08  Form 4 Physics · Friction decides whether A and B move together
+00:08–00:16  With friction: A and B accelerate together
+00:16–00:24  Remove friction: box A has no horizontal force, so B slides out
+00:24–01:30  A falls until it sits on the floor. The FBD shows N from the floor

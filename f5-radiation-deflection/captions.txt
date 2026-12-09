@@ -1,0 +1,5 @@
+00:00–00:10  Form 5 Physics · α, β and γ carry different charge, so they deflect differently
+00:10–00:34  Turn on the electric field: α one way, β the opposite, γ undeflected
+00:34–00:54  Press Down: the field reverses and the deflections reverse
+00:54–01:16  Switch to a magnetic field: charged particles curve; γ still goes straight
+01:16–01:35  Set B out of the paper: the curve reverses

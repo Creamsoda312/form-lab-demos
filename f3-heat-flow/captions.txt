@@ -1,0 +1,4 @@
+00:00–00:10  Form 3 Physics · Heat flows from hot to cold
+00:10–00:50  Put the objects together: heat flows until both reach the same temperature
+00:50–01:15  Preset: hot 2 kg at 80°C, cold 1 kg at 20°C — the final temperature changes
+01:15–01:44  The hotter object is heavier, so equilibrium is closer to the hot side
